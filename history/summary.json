@@ -95,17 +95,17 @@
     "url": "https://www.microsoft.com",
     "icon": "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico",
     "slug": "microsoft",
-    "status": "down",
-    "uptime": "31.87%",
-    "uptimeDay": "42.69%",
+    "status": "up",
+    "uptime": "31.86%",
+    "uptimeDay": "42.71%",
     "uptimeWeek": "6.10%",
     "uptimeMonth": "6.09%",
     "uptimeYear": "0.41%",
-    "time": 575,
-    "timeDay": 105,
-    "timeWeek": 2034,
-    "timeMonth": 2087,
-    "timeYear": 715,
+    "time": 576,
+    "timeDay": 147,
+    "timeWeek": 1838,
+    "timeMonth": 2042,
+    "timeYear": 714,
     "dailyMinutesDown": {
       "2026-07-10": 1371,
       "2026-07-09": 1440,
@@ -471,7 +471,7 @@
       "2026-11-29": 1440,
       "2026-11-28": 1440,
       "2026-11-27": 1440,
-      "2026-12-04": 283
+      "2026-12-04": 532
     }
   },
   {
