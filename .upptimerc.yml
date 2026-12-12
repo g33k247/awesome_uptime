@@ -3,20 +3,16 @@ owner: g33k247 # Your GitHub organization or username, where this repository liv
 repo: awesome_uptime # The name of this repository
 
 sites:
+  - name: CSU
+    url: https://mycsu.columbiasouthern.edu/professor/dashboard/
   - name: Google
     url: https://www.google.com
   - name: Hacker News
     url: https://news.ycombinator.com
   - name: Linux Handbook
     url: https://linuxhandbook.com
-  #- name: Netxcloud
-  #  url: https://questioning-bird-5561.dataplicity.io/nextcloud/
-  - name: WGU
-    url: https://www.wgu.edu
-  - name: Microsoft
-    url: https://www.microsoft.com
-  - name: VPNunlimited
-    url: https://my.keepsolid.com/
+  - name: Netxcloud
+    url: https://connect.raspberrypi.com/devices/8462fb3e-3109-491b-aa63-4bb3e3ac3c8d
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
